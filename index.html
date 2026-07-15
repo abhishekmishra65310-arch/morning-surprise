@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Good Morning 🤍</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(180deg,#ffd6e7,#fff5f9,#ffffff);
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:400px;
+padding:30px;
+border-radius:25px;
+background:rgba(255,255,255,.7);
+backdrop-filter:blur(10px);
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+animation:fade 1.5s;
+}
+
+h1{
+font-size:38px;
+color:#ff5f9e;
+margin-bottom:10px;
+}
+
+h2{
+font-size:22px;
+color:#555;
+margin-bottom:20px;
+}
+
+p{
+line-height:1.8;
+color:#666;
+}
+
+button{
+margin-top:25px;
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:#ff6fa8;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.popup{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.45);
+justify-content:center;
+align-items:center;
+}
+
+.box{
+width:90%;
+max-width:380px;
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Good Morning ☀️</h1>
+
+<h2>Madam Ji 🤍</h2>
+
+<p>
+Before your day begins,
+I just wanted to remind you that
+someone is quietly wishing
+for your happiness,
+your peace,
+and your beautiful smile today.
+</p>
+
+<button onclick="openLetter()">
+Open Your Morning Letter 💌
+</button>
+
+</div>
+
+<div class="popup" id="letter">
+
+<div class="box">
+
+<h2>🌸 Just For You</h2>
+
+<p>
+
+Happy 1st Month Anniversary. 🤍<br><br>
+
+Thank you for every smile,
+every conversation,
+and every beautiful memory.
+
+I hope today brings you peace,
+happiness,
+and countless reasons to smile.
+
+Take care of yourself,
+and never forget how special you are.
+
+🌸❤️
+
+</p>
+
+<br>
+
+<button onclick="closeLetter()">
+Close
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function openLetter(){
+document.getElementById("letter").style.display="flex";
+}
+
+function closeLetter(){
+document.getElementById("letter").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
